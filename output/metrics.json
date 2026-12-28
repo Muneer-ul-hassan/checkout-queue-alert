@@ -1,0 +1,7 @@
+{
+ "source": "user-supplied footage, full frame no crop",
+ "count_queue_area": 9,
+ "threshold": 5,
+ "duration_s": 12.0,
+ "excluded": "cashier, partial head behind till, next-lane man, background"
+}
